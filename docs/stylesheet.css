@@ -11,13 +11,13 @@
     box-shadow: 5px 5px 10px #283925;
 }
 
-.homePage h1 {
+.homeTitle {
     font-size: 64pt;
     font-weight: bold;
     text-align: center;
 }
 
-.homePage h2 {
+.homeSubtitle {
     font-weight: lighter;
     font-style: italic;
     text-align: center;
@@ -30,12 +30,12 @@
     text-align: center;
 }
 
-.poemLinks li {
+.poemLinkItem {
     font-size: 1.5em;
     margin-bottom: 10px;
 }
 
-.poemLinks a {
+.poemLink {
     color: #C4E7B7;
 }
 
@@ -49,17 +49,46 @@
     margin: 90px auto 40px auto;
 }
 
-.poemTitle {
+.poemImage {
+    text-align: center;
+    margin: 0 0 24px 0;
+}
+
+.redWheelTitle {
+    font-size: 2em;
     font-weight: normal;
-    font-style: normal;
     text-align: center;
     margin: 0 0 6px 0;
+}
+
+.hopeTitle {
+    font-size: 2.17em;
+    font-weight: normal;
+    font-style: italic;
+    color: #222222;
+    text-align: center;
+    margin: 0 0 6px 0;
+}
+
+.fireIceTitle {
+    font-size: 2.83em;
+    font-weight: bold;
+    color: #222222;
+    text-align: center;
+    margin: 0 0 6px 0;
+}
+
+.fireWord {
+    color: #C8452A;
+}
+
+.iceWord {
+    color: #2F7FB0;
 }
 
 .poet {
     font-size: 1em;
     font-weight: normal;
-    font-style: normal;
     color: #787878;
     text-align: center;
     margin: 0 0 40px 0;
@@ -72,39 +101,23 @@
     margin: 0 0 6px 0;
 }
 
-.stanzaStart {
-    margin-top: 28px;
-}
-
-.poemImage {
+.stanzaLine {
+    font-size: 1.25em;
+    color: #222222;
     text-align: center;
-    margin: 0 0 24px 0;
+    margin: 28px 0 6px 0;
 }
 
-.redWheel .poemTitle {
-    font-size: 2em;
-}
-
-.redWheel .line {
+.redWheelLine {
     font-size: 1.5em;
-}
-
-.hope .poemTitle {
-    font-size: 2.17em;
-    font-style: italic;
     color: #222222;
+    text-align: center;
+    margin: 0 0 6px 0;
 }
 
-.fireIce .poemTitle {
-    font-size: 2.83em;
-    font-weight: bold;
+.redWheelStanzaLine {
+    font-size: 1.5em;
     color: #222222;
-}
-
-.fireWord {
-    color: #C8452A;
-}
-
-.iceWord {
-    color: #2F7FB0;
+    text-align: center;
+    margin: 28px 0 6px 0;
 }
