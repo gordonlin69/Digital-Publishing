@@ -1,9 +1,110 @@
-body {
-    
+.homePage {
+    background-color: #2E6849;
 }
 
 .opaqueContainer {
-   
+    background-color: rgba(196, 231, 183, 0.2);
+    border-radius: 5px;
+    margin: 100px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    box-shadow: 5px 5px 10px #283925;
 }
 
+.homePage h1 {
+    font-size: 64pt;
+    font-weight: bold;
+    text-align: center;
+}
 
+.homePage h2 {
+    font-weight: lighter;
+    font-style: italic;
+    text-align: center;
+}
+
+.poemLinks {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.poemLinks li {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.poemLinks a {
+    color: #C4E7B7;
+}
+
+.poemPage {
+    background-color: white;
+    margin: 0;
+}
+
+.poem {
+    width: 430px;
+    margin: 90px auto 40px auto;
+}
+
+.poemTitle {
+    font-weight: normal;
+    font-style: normal;
+    text-align: center;
+    margin: 0 0 6px 0;
+}
+
+.poet {
+    font-size: 1em;
+    font-weight: normal;
+    font-style: normal;
+    color: #787878;
+    text-align: center;
+    margin: 0 0 40px 0;
+}
+
+.line {
+    font-size: 1.25em;
+    color: #222222;
+    text-align: center;
+    margin: 0 0 6px 0;
+}
+
+.stanzaStart {
+    margin-top: 28px;
+}
+
+.poemImage {
+    text-align: center;
+    margin: 0 0 24px 0;
+}
+
+.redWheel .poemTitle {
+    font-size: 2em;
+}
+
+.redWheel .line {
+    font-size: 1.5em;
+}
+
+.hope .poemTitle {
+    font-size: 2.17em;
+    font-style: italic;
+    color: #222222;
+}
+
+.fireIce .poemTitle {
+    font-size: 2.83em;
+    font-weight: bold;
+    color: #222222;
+}
+
+.fireWord {
+    color: #C8452A;
+}
+
+.iceWord {
+    color: #2F7FB0;
+}
