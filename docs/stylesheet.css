@@ -1,14 +1,14 @@
 .homePage {
-    background-color: #2E6849;
+    background-color: SeaGreen;
 }
 
 .opaqueContainer {
-    background-color: rgba(196, 231, 183, 0.2);
+    background-color: MediumSeaGreen;
     border-radius: 5px;
     margin: 100px;
     padding-top: 100px;
     padding-bottom: 100px;
-    box-shadow: 5px 5px 10px #283925;
+    box-shadow: 5px 5px 10px DarkGreen;
 }
 
 .homeTitle {
@@ -36,11 +36,11 @@
 }
 
 .poemLink {
-    color: #C4E7B7;
+    color: Honeydew;
 }
 
 .poemPage {
-    background-color: white;
+    background-color: White;
     margin: 0;
 }
 
@@ -65,7 +65,7 @@
     font-size: 2.17em;
     font-weight: normal;
     font-style: italic;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 0 0 6px 0;
 }
@@ -73,51 +73,51 @@
 .fireIceTitle {
     font-size: 2.83em;
     font-weight: bold;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 0 0 6px 0;
 }
 
 .fireWord {
-    color: #C8452A;
+    color: Firebrick;
 }
 
 .iceWord {
-    color: #2F7FB0;
+    color: SteelBlue;
 }
 
 .poet {
     font-size: 1em;
     font-weight: normal;
-    color: #787878;
+    color: Gray;
     text-align: center;
     margin: 0 0 40px 0;
 }
 
 .line {
     font-size: 1.25em;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 0 0 6px 0;
 }
 
 .stanzaLine {
     font-size: 1.25em;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 28px 0 6px 0;
 }
 
 .redWheelLine {
     font-size: 1.5em;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 0 0 6px 0;
 }
 
 .redWheelStanzaLine {
     font-size: 1.5em;
-    color: #222222;
+    color: Black;
     text-align: center;
     margin: 28px 0 6px 0;
 }
