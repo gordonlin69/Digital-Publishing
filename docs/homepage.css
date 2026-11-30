@@ -1,0 +1,60 @@
+:root {
+    --heading-font: "IM Fell English", serif;
+    --body-font: "EB Garamond", serif;
+}
+
+body {
+    font-family: var(--body-font);
+    color: Black;
+    background-color: White;
+}
+
+.navLink {
+    color: Black;
+}
+
+.navLink:hover {
+    color: Gray;
+}
+
+.navActive {
+    background-color: WhiteSmoke;
+}
+
+.splash {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+    font-family: var(--heading-font);
+    color: Maroon;
+}
+
+.byline {
+    font-style: italic;
+}
+
+.heading {
+    font-family: var(--heading-font);
+}
+
+.button {
+    font-weight: bold;
+    color: White;
+    background-color: Maroon;
+}
+
+.button:hover {
+    color: White;
+    background-color: Black;
+}
+
+.footer {
+    color: DimGray;
+    background-color: WhiteSmoke;
+    border-color: Gray;
+}
+
+.footerLink {
+    color: DimGray;
+}
