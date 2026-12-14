@@ -1,43 +1,53 @@
+/* fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=IM+Fell+English&display=swap');
+
+/* font variables */
 :root {
     --heading-font: "IM Fell English", serif;
     --body-font: "EB Garamond", serif;
 }
 
+/* page */
 body {
     font-family: var(--body-font);
     color: Black;
     background-color: White;
 }
 
+/* nav bar */
 .navLink {
     color: Black;
 }
 
 .navLink:hover {
-    color: Gray;
+    color: DimGray;
 }
 
 .navActive {
     background-color: WhiteSmoke;
 }
 
+/* splash */
 .splash {
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
 }
 
+/* headings and text */
 .title {
     font-family: var(--heading-font);
     color: Maroon;
-}
-
-.byline {
-    font-style: italic;
 }
 
 .heading {
     font-family: var(--heading-font);
 }
 
+.byline {
+    font-style: italic;
+    color: DimGray;
+}
+
+/* buttons */
 .button {
     font-weight: bold;
     color: White;
@@ -49,10 +59,21 @@ body {
     background-color: Black;
 }
 
+/* links in text */
+.textLink {
+    color: Maroon;
+}
+
+/* collection entries */
+.entry {
+    border-color: DimGray;
+}
+
+/* footer */
 .footer {
     color: DimGray;
     background-color: WhiteSmoke;
-    border-color: Gray;
+    border-color: DimGray;
 }
 
 .footerLink {
